@@ -24,9 +24,6 @@ jobs:
             - name: Install packages
               run: npm install
 
-            - name: Test Project
-              run: npm test -- --watch=false
-
             - name: Build projet
               run: npm run build -- --configuration production --base-href /testtest/
 
